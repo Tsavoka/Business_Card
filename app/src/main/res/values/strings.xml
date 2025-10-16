@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Business Card</string>
+    <string name="name">Android</string>
+    <string name="title">Android Developer</string>
+    <string name="phone">+11 (123) 222 33 44</string>
+    <string name="share">\@AndroidDev</string>
+    <string name="email">android@android.com</string>
+</resources>
